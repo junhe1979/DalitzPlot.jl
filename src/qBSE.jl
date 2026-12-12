@@ -1505,7 +1505,7 @@ function TGA(para, cfinal, cinter, ranges)
     ranges = collect(ranges)
     resc = collect(para.resc)
 
-    E, IH, Dim, k, P, Et, TGt, Range, D = para.E, para.IH, para.Dim, para.k, para.P, para.Et, para.TGt, para.Range, para.D
+    E, IH, Dim, k, P, Et, TGt, Range, D = para.E, para.IH, para.Dim, copy(para.k), para.P, para.Et, para.TGt, para.Range, para.D
     qn, CH, SYS = para.qn, para.CH, para.SYS
 
 

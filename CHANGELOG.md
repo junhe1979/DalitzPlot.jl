@@ -1,5 +1,8 @@
 # Changelog
 
+## [0.5.3] - 2026-12-12
+- Fixed a bug in `qBSE.TGA` where the input `k` could be unintentionally modified.
+
 ## [0.5.2] - 2026-10-1
 
 Fixed several known issues to improve version stability and overall runtime performance.
