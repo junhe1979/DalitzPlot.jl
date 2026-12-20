@@ -512,7 +512,7 @@ For each generated event, `Nsum3` uses the particle-index combinations in `laxes
   \frac{w}{N_{\rm pair}}=\frac{w}{2}.
   $$
 
-  Therefore, the total contribution of the event to the two-dimensional distribution remains $w$.
+Therefore, the total contribution of each event to the two-dimensional distribution remains $w$, ensuring that all invariant mass spectra have the same integrated value. If the experimental results are presented without normalization by $N_{\rm pair}$, an appropriate scaling factor should be applied to ensure a consistent comparison.
 
   In `symmetrize = false` mode, only the first valid pair in `fill_pairs` is used, and the full event weight $w$ is deposited in the corresponding two-dimensional bin.
 
